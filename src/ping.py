@@ -13,6 +13,7 @@ def ping_host(host):
             command,
             capture_output=True,
             text=True,
+            encoding="cp850",
             timeout=10
         )
         print(result.stdout)
@@ -25,3 +26,5 @@ def ping_host(host):
     except FileNotFoundError:
         print("Erreur : commande ping introuvable.")
         return False
+
+
